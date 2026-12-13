@@ -33,8 +33,8 @@ python -m uvicorn main:app --reload --port 8001
 ### 2. Средний балл студента (`GET /students/{student_name}/average`)
 ![Средний балл студента](screenshots/03_post_grade.png)
 
-### 3. Отчёт по студентам (`GET /reports/students`)
+### 3. Отчет по студентам (`GET /reports/students`)
 ![Отчет по студентам](screenshots/04_post_grade.png)
 
-### 4. Отчёт по группам (`GET /reports/groups`)
+### 4. Отчет по группам (`GET /reports/groups`)
 ![Отчет по группам](screenshots/05_post_grade.png)
